@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hari Prathap · Links</title>
+<meta name="description" content="Hari Prathap: YouTube, LinkedIn, Instagram and GitHub.">
+<meta name="theme-color" content="#0C0906">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Hari Prathap">
+<meta property="og:description" content="Vlogs from IIT Hyderabad on Prathap's Unscripted, plus LinkedIn, Instagram and GitHub.">
+<meta property="og:url" content="https://hari487-coder.github.io/links/">
+<meta property="og:image" content="https://hari487-coder.github.io/links/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800&family=Instrument+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  /* Tokens: the reel's own sepia map (shadow 12,9,6 to highlight 248,234,207) */
+  :root {
+    --ink: #0C0906;
+    --paper: #F8EACF;
+    --caption: #F4F0E8;
+    --dust: #A89C88;
+    --line: rgba(248, 234, 207, 0.14);
+    --wash: rgba(248, 234, 207, 0.05);
+    --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+  * { box-sizing: border-box; margin: 0; }
+  html { background: var(--ink); color-scheme: dark; }
+  body {
+    min-height: 100svh;
+    background: var(--ink);
+    color: var(--caption);
+    font: 400 16px/1.45 "Instrument Sans", system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+  /* blurred dark copy of the card, as in the reel's tilted windows */
+  .backdrop {
+    position: fixed; inset: -40px -40px auto; height: 75svh; z-index: 0;
+    background: url("card.jpg") center 30% / cover;
+    filter: blur(28px) brightness(0.33);
+    -webkit-mask-image: linear-gradient(#000 40%, transparent);
+            mask-image: linear-gradient(#000 40%, transparent);
+  }
+  main {
+    position: relative; z-index: 1;
+    width: min(100%, 440px); margin: 0 auto;
+    padding: 28px 16px max(40px, env(safe-area-inset-bottom));
+  }
+  .hero { position: relative; height: 400px; display: grid; place-items: center; perspective: 1100px; }
+  .outline {
+    position: absolute; top: 50%; left: 50%; transform: translate(-50%, -54%);
+    font: 800 min(52vw, 230px)/0.8 "Big Shoulders Display", Impact, sans-serif;
+    letter-spacing: 0.02em; color: transparent;
+    -webkit-text-stroke: 1.5px rgba(248, 234, 207, 0.32);
+    white-space: nowrap; user-select: none;
+    animation: rise 1.4s var(--ease) both;
+  }
+  .card {
+    position: relative; width: 224px; aspect-ratio: 4 / 5;
+    border-radius: 22px; overflow: hidden;
+    transform: rotateY(-14deg) rotateZ(-3deg);
+    box-shadow: 0 0 0 1.5px rgba(248, 234, 207, 0.6), 0 0 26px rgba(248, 234, 207, 0.16), 0 34px 60px rgba(0, 0, 0, 0.65);
+    animation: settle 1.1s 0.1s var(--ease) both;
+  }
+  .card img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  h1 {
+    margin-top: 6px; text-align: center;
+    font: 700 28px/1.1 "Instrument Sans", sans-serif;
+    letter-spacing: 0.06em; text-transform: uppercase; color: var(--caption);
+  }
+  .sub { margin-top: 8px; text-align: center; color: var(--dust); font-size: 15px; letter-spacing: 0.02em; }
+  ul { list-style: none; padding: 0; margin-top: 30px; display: grid; gap: 12px; }
+  li { animation: up 0.7s var(--ease) both; }
+  li:nth-child(1) { animation-delay: 0.45s; }
+  li:nth-child(2) { animation-delay: 0.52s; }
+  li:nth-child(3) { animation-delay: 0.59s; }
+  li:nth-child(4) { animation-delay: 0.66s; }
+  .link {
+    display: grid; grid-template-columns: 26px 1fr 18px; align-items: center; gap: 16px;
+    min-height: 68px; padding: 12px 18px;
+    border: 1px solid var(--line); border-radius: 18px; background: var(--wash);
+    color: inherit; text-decoration: none;
+    transition: background 0.25s var(--ease), border-color 0.25s var(--ease), transform 0.25s var(--ease);
+  }
+  .link:hover { background: rgba(248, 234, 207, 0.1); border-color: rgba(248, 234, 207, 0.32); transform: translateX(3px); }
+  .link:focus-visible { outline: 2px solid var(--paper); outline-offset: 3px; }
+  .link svg { width: 24px; height: 24px; fill: var(--paper); }
+  .link .go { width: 16px; height: 16px; fill: none; stroke: var(--dust); stroke-width: 2; }
+  .name { display: block; font-weight: 700; font-size: 17px; color: var(--paper); }
+  .what { display: block; font-size: 13.5px; color: var(--dust); margin-top: 2px; }
+  .feature { border-color: rgba(248, 234, 207, 0.38); background: rgba(248, 234, 207, 0.09); min-height: 78px; }
+  .feature .what { color: var(--caption); }
+  footer { margin-top: 36px; text-align: center; color: var(--dust); font-size: 12px; letter-spacing: 0.22em; text-transform: uppercase; opacity: 0.7; }
+  @keyframes settle { from { opacity: 0; transform: translateY(28px) rotateY(-42deg) rotateZ(-9deg) scale(0.92); } }
+  @keyframes rise { from { opacity: 0; transform: translate(-50%, -44%); } }
+  @keyframes up { from { opacity: 0; transform: translateY(14px); } }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+  }
+  @media (max-width: 360px) { .hero { height: 360px; } .card { width: 200px; } }
+</style>
+</head>
+<body>
+<div class="backdrop" aria-hidden="true"></div>
+<main>
+  <header class="hero">
+    <span class="outline" aria-hidden="true">HARI</span>
+    <figure class="card"><img src="card.jpg" width="800" height="1000" alt="Hari Prathap at the IIT Hyderabad sports complex"></figure>
+  </header>
+  <h1>Hari Prathap</h1>
+  <p class="sub">IITH '28 · Prathap's Unscripted</p>
+
+  <ul>
+    <li>
+      <a class="link feature" href="https://www.youtube.com/@prathap369-q8f" rel="me">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>
+        <span><span class="name">YouTube</span><span class="what">Vlog 01 is out: the IIT Hyderabad sports complex</span></span>
+        <svg class="go" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg>
+      </a>
+    </li>
+    <li>
+      <a class="link" href="https://www.linkedin.com/in/prathap-balamurugan/" rel="me">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+        <span><span class="name">LinkedIn</span><span class="what">Work and study</span></span>
+        <svg class="go" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg>
+      </a>
+    </li>
+    <li>
+      <a class="link" href="https://www.instagram.com/mathesis_ai/">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm5 3.5a4.5 4.5 0 1 1 0 9 4.5 4.5 0 0 1 0-9zm0 2a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5zM17.5 5.3a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4z"/></svg>
+        <span><span class="name">Instagram</span><span class="what">@mathesis_ai</span></span>
+        <svg class="go" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg>
+      </a>
+    </li>
+    <li>
+      <a class="link" href="https://github.com/Hari487-coder" rel="me">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 0-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6 0-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.6.2 2.8.1 3.2.8.8 1.3 1.9 1.3 3.2 0 4.6-2.8 5.6-5.5 5.9.5.4.9 1 .9 2.2v3.3c0 .3.1.7.8.6A12 12 0 0 0 12 .3"/></svg>
+        <span><span class="name">GitHub</span><span class="what">Hari487-coder</span></span>
+        <svg class="go" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg>
+      </a>
+    </li>
+  </ul>
+
+  <footer>IIT Hyderabad</footer>
+</main>
+</body>
+</html>
